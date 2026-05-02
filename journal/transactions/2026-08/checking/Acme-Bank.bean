@@ -1,0 +1,33 @@
+2026-08-03 ! "Cedar Park Residences" "2026-08 Rent autopay"
+  Liabilities:Payable:Rent                       1850.00 USD
+    tid: "rent_clear:2026-08"
+  Assets:Checking:Acme-Bank
+
+2026-08-07 ! "Verizon" "Fios Internet"
+  Expenses:Home:Internet                           79.99 USD
+    tid: "internet:2026-08"
+  Assets:Checking:Acme-Bank
+
+2026-08-10 ! "Visa Autopay" "Statement payment"
+  Liabilities:Credit:Visa                         970.27 USD
+    tid: "cc_autopay:2026-08"
+  Assets:Checking:Acme-Bank                      -970.27 USD
+
+2026-08-14 ! "Acme Inc" ""
+  Assets:Checking:Acme-Bank                      2950.00 USD
+    tid: "paycheck_1:2026-08"
+  Income:Salary:Acme                            -2950.00 USD
+
+2026-08-16 ! "Acme Bank" "Transfer to savings"
+  Assets:Saving:Acme-Bank                         600.00 USD
+    tid: "savings_transfer:2026-08"
+  Assets:Checking:Acme-Bank
+
+2026-08-18 ! "Vanguard" "Brokerage funding"
+  Assets:Investment:Brokerage:Cash                600.00 USD
+  Assets:Checking:Acme-Bank                      -600.00 USD
+
+2026-08-31 ! "Acme Inc" ""
+  Assets:Checking:Acme-Bank                      2950.00 USD
+    tid: "paycheck_2:2026-08"
+  Income:Salary:Acme                            -2950.00 USD

@@ -1,0 +1,162 @@
+2026-08-01 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-08-01 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -4.96 USD
+  Expenses:Food:Coffee                              4.96 USD
+
+2026-08-03 ! "Cafe Mogador" ""
+  Liabilities:Credit:Visa                         -45.39 USD
+  Expenses:Food:Restaurants                        45.39 USD
+
+2026-08-03 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-08-03 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -7.49 USD
+  Expenses:Food:Coffee                              7.49 USD
+
+2026-08-04 ! "Joe's Pizza" ""
+  Liabilities:Credit:Visa                         -25.72 USD
+  Expenses:Food:Restaurants                        25.72 USD
+
+2026-08-04 ! "Whole Foods" ""
+  Liabilities:Credit:Visa                         -84.84 USD
+  Expenses:Food:Groceries                          84.84 USD
+
+2026-08-06 ! "Grubhub" ""
+  Liabilities:Credit:Visa                         -37.93 USD
+  Expenses:Food:Restaurants                        37.93 USD
+
+2026-08-06 ! "Trader Joes" ""
+  Liabilities:Credit:Visa                         -81.11 USD
+  Expenses:Food:Groceries                          81.11 USD
+
+2026-08-08 ! "Spotify" "Spotify Premium"
+  Expenses:Subscriptions:Spotify                   11.99 USD
+    tid: "spotify:2026-08"
+  Liabilities:Credit:Visa
+
+2026-08-10 ! "Amazon" ""
+  Liabilities:Credit:Visa                         -48.36 USD
+  Expenses:Shopping                                48.36 USD
+
+2026-08-10 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-08-10 ! "Whole Foods" ""
+  Liabilities:Credit:Visa                        -104.48 USD
+  Expenses:Food:Groceries                         104.48 USD
+
+2026-08-11 ! "Joe's Pizza" ""
+  Liabilities:Credit:Visa                         -17.14 USD
+  Expenses:Food:Restaurants                        17.14 USD
+
+2026-08-11 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-08-11 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -7.52 USD
+  Expenses:Food:Coffee                              7.52 USD
+
+2026-08-13 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-08-14 ! "Grubhub" ""
+  Liabilities:Credit:Visa                         -29.60 USD
+  Expenses:Food:Restaurants                        29.60 USD
+
+2026-08-14 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-08-14 ! "Netflix" "Netflix Standard"
+  Expenses:Subscriptions:Netflix                   15.49 USD
+    tid: "netflix:2026-08"
+  Liabilities:Credit:Visa
+
+2026-08-17 ! "Costco" ""
+  Liabilities:Credit:Visa                        -180.20 USD
+  Expenses:Food:Groceries                         180.20 USD
+
+2026-08-17 ! "Doordash" ""
+  Liabilities:Credit:Visa                         -33.64 USD
+  Expenses:Food:Restaurants                        33.64 USD
+
+2026-08-17 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-08-17 ! "Uber" ""
+  Liabilities:Credit:Visa                         -21.41 USD
+  Expenses:Transportation:Rideshare                21.41 USD
+
+2026-08-18 ! "Amazon" ""
+  Liabilities:Credit:Visa                         -22.87 USD
+  Expenses:Shopping                                22.87 USD
+
+2026-08-18 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-08-18 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-08-19 ! "Doordash" ""
+  Liabilities:Credit:Visa                         -18.97 USD
+  Expenses:Food:Restaurants                        18.97 USD
+
+2026-08-19 ! "Trader Joes" ""
+  Liabilities:Credit:Visa                         -89.72 USD
+  Expenses:Food:Groceries                          89.72 USD
+
+2026-08-20 ! "Trader Joes" ""
+  Liabilities:Credit:Visa                         -78.18 USD
+  Expenses:Food:Groceries                          78.18 USD
+
+2026-08-22 ! "Apple" "Apple One"
+  Expenses:Subscriptions:Apple                     19.95 USD
+    tid: "apple_one:2026-08"
+  Liabilities:Credit:Visa
+
+2026-08-23 ! "Amazon" ""
+  Liabilities:Credit:Visa                         -52.23 USD
+  Expenses:Shopping                                52.23 USD
+
+2026-08-25 ! "Blue Bottle Coffee" ""
+  Liabilities:Credit:Visa                          -9.71 USD
+  Expenses:Food:Coffee                              9.71 USD
+
+2026-08-25 ! "Doordash" ""
+  Liabilities:Credit:Visa                         -22.20 USD
+  Expenses:Food:Restaurants                        22.20 USD
+
+2026-08-25 ! "Lyft" ""
+  Liabilities:Credit:Visa                         -11.14 USD
+  Expenses:Transportation:Rideshare                11.14 USD
+
+2026-08-25 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-08-25 ! "Uber" ""
+  Liabilities:Credit:Visa                         -24.96 USD
+  Expenses:Transportation:Rideshare                24.96 USD
+
+2026-08-28 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -7.38 USD
+  Expenses:Food:Coffee                              7.38 USD
+
+2026-08-29 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -6.66 USD
+  Expenses:Food:Coffee                              6.66 USD
+
+2026-08-31 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -7.87 USD
+  Expenses:Food:Coffee                              7.87 USD

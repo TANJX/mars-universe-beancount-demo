@@ -1,0 +1,12 @@
+include "accounts.bean"
+include "*/*/*.bean"
+include "*/*/*/*.bean"
+
+option "operating_currency" "USD"
+option "title" "Acme Demo"
+option "account_rounding" "Equity:Rounding"
+option "inferred_tolerance_default" "USD:0.01"
+
+2024-01-01 custom "fava-option" "auto-reload" "true"
+2024-01-01 custom "fava-option" "show-accounts-with-zero-balance" "false"
+2024-01-01 custom "fava-extension" "ledger_data_api"

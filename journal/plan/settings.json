@@ -1,0 +1,12 @@
+{
+  "bankFloor": "0.00",
+  "bankPanel": {
+    "bankOrder": [
+      "Assets:Checking:Acme-Bank",
+      "Assets:Saving:Acme-Bank",
+      "Assets:Investment:Brokerage:Cash"
+    ],
+    "hiddenBanks": [],
+    "excludedFromTotalBanks": []
+  }
+}

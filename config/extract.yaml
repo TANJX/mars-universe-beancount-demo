@@ -1,0 +1,25 @@
+# Demo extract configuration.
+# Loaded by `uv run extract`. Path: <LEDGER_DIR>/config/extract.yaml.
+# The demo doesn't ship statement CSVs, so this file is shape-only — kept
+# alongside the other config files so the schema is visible to anyone using
+# this repo as a template.
+
+importers:
+  excluded_accounts: []
+
+accounts:
+  - path: checking/Acme-Bank
+    bank: AcmeBank
+    importer: AcmeCheckingImporter
+    options:
+      type: checking
+
+  - path: saving/Acme-Bank
+    bank: AcmeBank
+    importer: AcmeCheckingImporter
+    options:
+      type: saving
+
+  - path: credit/Visa
+    bank: AcmeBank
+    importer: AcmeCreditImporter

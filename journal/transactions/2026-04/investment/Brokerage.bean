@@ -1,0 +1,3 @@
+2026-04-20 * "Vanguard" "Buy 1 VTI"
+  Assets:Investment:Brokerage:VTI                 1.0000 VTI {247.57 USD}
+  Assets:Investment:Brokerage:Cash               -247.57 USD

@@ -1,0 +1,194 @@
+2025-12-01 * "Cafe Mogador" ""
+  Liabilities:Credit:Visa                         -63.29 USD
+  Expenses:Food:Restaurants                        63.29 USD
+
+2025-12-01 * "Doordash" ""
+  Liabilities:Credit:Visa                         -34.33 USD
+  Expenses:Food:Restaurants                        34.33 USD
+
+2025-12-02 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-03 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-04 * "Doordash" ""
+  Liabilities:Credit:Visa                         -34.36 USD
+  Expenses:Food:Restaurants                        34.36 USD
+
+2025-12-04 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-05 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-05 * "Trader Joes" ""
+  Liabilities:Credit:Visa                         -45.75 USD
+  Expenses:Food:Groceries                          45.75 USD
+
+2025-12-05 * "Uber" ""
+  Liabilities:Credit:Visa                         -29.15 USD
+  Expenses:Transportation:Rideshare                29.15 USD
+
+2025-12-05 * "Whole Foods" ""
+  Liabilities:Credit:Visa                         -88.31 USD
+  Expenses:Food:Groceries                          88.31 USD
+
+2025-12-06 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-08 * "Spotify" "Spotify Premium"
+  Expenses:Subscriptions:Spotify                   11.99 USD
+    tid: "spotify:2025-12"
+  Liabilities:Credit:Visa
+
+2025-12-08 * "Trader Joes" ""
+  Liabilities:Credit:Visa                         -77.91 USD
+  Expenses:Food:Groceries                          77.91 USD
+
+2025-12-09 * "Joe's Pizza" ""
+  Liabilities:Credit:Visa                         -27.55 USD
+  Expenses:Food:Restaurants                        27.55 USD
+
+2025-12-10 * "Amazon" ""
+  Liabilities:Credit:Visa                         -45.12 USD
+  Expenses:Shopping                                45.12 USD
+
+2025-12-10 * "Grubhub" ""
+  Liabilities:Credit:Visa                         -25.00 USD
+  Expenses:Food:Restaurants                        25.00 USD
+
+2025-12-10 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-11 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-13 * "Blue Bottle Coffee" ""
+  Liabilities:Credit:Visa                          -7.67 USD
+  Expenses:Food:Coffee                              7.67 USD
+
+2025-12-13 * "Whole Foods" ""
+  Liabilities:Credit:Visa                         -75.77 USD
+  Expenses:Food:Groceries                          75.77 USD
+
+2025-12-14 * "Netflix" "Netflix Standard"
+  Expenses:Subscriptions:Netflix                   15.49 USD
+    tid: "netflix:2025-12"
+  Liabilities:Credit:Visa
+
+2025-12-14 * "Whole Foods" ""
+  Liabilities:Credit:Visa                        -121.31 USD
+  Expenses:Food:Groceries                         121.31 USD
+
+2025-12-16 * "Trader Joes" ""
+  Liabilities:Credit:Visa                         -54.51 USD
+  Expenses:Food:Groceries                          54.51 USD
+
+2025-12-17 * "Doordash" ""
+  Liabilities:Credit:Visa                         -24.03 USD
+  Expenses:Food:Restaurants                        24.03 USD
+
+2025-12-17 * "Lyft" ""
+  Liabilities:Credit:Visa                         -29.19 USD
+  Expenses:Transportation:Rideshare                29.19 USD
+
+2025-12-17 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-18 * "Amazon" ""
+  Liabilities:Credit:Visa                         -74.69 USD
+  Expenses:Shopping                                74.69 USD
+
+2025-12-18 * "Doordash" ""
+  Liabilities:Credit:Visa                         -38.66 USD
+  Expenses:Food:Restaurants                        38.66 USD
+
+2025-12-18 * "Trader Joes" ""
+  Liabilities:Credit:Visa                         -45.60 USD
+  Expenses:Food:Groceries                          45.60 USD
+
+2025-12-19 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-21 * "CVS" ""
+  Liabilities:Credit:Visa                         -18.08 USD
+  Expenses:Healthcare                              18.08 USD
+
+2025-12-21 * "Grubhub" ""
+  Liabilities:Credit:Visa                         -22.82 USD
+  Expenses:Food:Restaurants                        22.82 USD
+
+2025-12-21 * "Starbucks" ""
+  Liabilities:Credit:Visa                          -5.30 USD
+  Expenses:Food:Coffee                              5.30 USD
+
+2025-12-22 * "Apple" "Apple One"
+  Expenses:Subscriptions:Apple                     19.95 USD
+    tid: "apple_one:2025-12"
+  Liabilities:Credit:Visa
+
+2025-12-22 * "Starbucks" ""
+  Liabilities:Credit:Visa                          -6.61 USD
+  Expenses:Food:Coffee                              6.61 USD
+
+2025-12-23 * "Amazon" ""
+  Liabilities:Credit:Visa                         -28.70 USD
+  Expenses:Shopping                                28.70 USD
+
+2025-12-25 * "Grubhub" ""
+  Liabilities:Credit:Visa                         -21.14 USD
+  Expenses:Food:Restaurants                        21.14 USD
+
+2025-12-25 * "Joe's Pizza" ""
+  Liabilities:Credit:Visa                         -14.86 USD
+  Expenses:Food:Restaurants                        14.86 USD
+
+2025-12-25 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-26 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-28 * "Starbucks" ""
+  Liabilities:Credit:Visa                          -5.05 USD
+  Expenses:Food:Coffee                              5.05 USD
+
+2025-12-29 * "CVS" ""
+  Liabilities:Credit:Visa                         -21.97 USD
+  Expenses:Healthcare                              21.97 USD
+
+2025-12-29 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-30 * "Joe's Pizza" ""
+  Liabilities:Credit:Visa                         -13.70 USD
+  Expenses:Food:Restaurants                        13.70 USD
+
+2025-12-30 * "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2025-12-30 * "Trader Joes" ""
+  Liabilities:Credit:Visa                         -71.07 USD
+  Expenses:Food:Groceries                          71.07 USD
+
+2025-12-31 * "Amazon" ""
+  Liabilities:Credit:Visa                         -29.58 USD
+  Expenses:Shopping                                29.58 USD
+
+2025-12-31 * "Uber" ""
+  Liabilities:Credit:Visa                         -26.29 USD
+  Expenses:Transportation:Rideshare                26.29 USD

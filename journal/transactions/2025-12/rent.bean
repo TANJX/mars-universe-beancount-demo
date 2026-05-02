@@ -1,0 +1,4 @@
+2025-12-01 * "Cedar Park Residences" "2025-12 Rent"
+  Expenses:Home:Rent                             1850.00 USD
+    tid: "rent:2025-12"
+  Liabilities:Payable:Rent

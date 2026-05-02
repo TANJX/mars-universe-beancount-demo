@@ -1,0 +1,33 @@
+2025-12-03 * "Cedar Park Residences" "2025-12 Rent autopay"
+  Liabilities:Payable:Rent                       1850.00 USD
+    tid: "rent_clear:2025-12"
+  Assets:Checking:Acme-Bank
+
+2025-12-07 * "Verizon" "Fios Internet"
+  Expenses:Home:Internet                           79.99 USD
+    tid: "internet:2025-12"
+  Assets:Checking:Acme-Bank
+
+2025-12-10 * "Visa Autopay" "Statement payment"
+  Liabilities:Credit:Visa                        1231.00 USD
+    tid: "cc_autopay:2025-12"
+  Assets:Checking:Acme-Bank                     -1231.00 USD
+
+2025-12-15 * "Acme Inc" ""
+  Assets:Checking:Acme-Bank                      2950.00 USD
+    tid: "paycheck_1:2025-12"
+  Income:Salary:Acme                            -2950.00 USD
+
+2025-12-16 * "Acme Bank" "Transfer to savings"
+  Assets:Saving:Acme-Bank                         600.00 USD
+    tid: "savings_transfer:2025-12"
+  Assets:Checking:Acme-Bank
+
+2025-12-18 * "Vanguard" "Brokerage funding"
+  Assets:Investment:Brokerage:Cash                600.00 USD
+  Assets:Checking:Acme-Bank                      -600.00 USD
+
+2025-12-31 * "Acme Inc" ""
+  Assets:Checking:Acme-Bank                      2950.00 USD
+    tid: "paycheck_2:2025-12"
+  Income:Salary:Acme                            -2950.00 USD

@@ -1,0 +1,60 @@
+; Synthetic demo ledger — fictional persona "Alex" employed at "Acme Inc".
+; All accounts opened on 2024-01-01 to keep the open dates out of the way.
+
+; Assets
+2024-01-01 open Assets:Checking:Acme-Bank USD
+2024-01-01 open Assets:Saving:Acme-Bank USD
+2024-01-01 open Assets:Investment:Brokerage:Cash USD
+2024-01-01 open Assets:Investment:Brokerage:VTI VTI
+
+2024-01-01 open Assets:Receivable:Others USD
+2024-01-01 open Assets:Pending-Transfer USD
+
+; Liabilities
+2024-01-01 open Liabilities:Credit:Visa USD
+2024-01-01 open Liabilities:Payable:Rent USD
+2024-01-01 open Liabilities:Payable:Others USD
+
+; Income
+2024-01-01 open Income:Salary:Acme USD
+2024-01-01 open Income:Interest USD
+2024-01-01 open Income:Dividend USD
+2024-01-01 open Income:Rebate USD
+
+; Expenses
+2024-01-01 open Expenses:Home:Rent USD
+2024-01-01 open Expenses:Home:Utilities USD
+2024-01-01 open Expenses:Home:Internet USD
+2024-01-01 open Expenses:Food:Groceries USD
+2024-01-01 open Expenses:Food:Restaurants USD
+2024-01-01 open Expenses:Food:Coffee USD
+2024-01-01 open Expenses:Transportation:Public USD
+2024-01-01 open Expenses:Transportation:Rideshare USD
+2024-01-01 open Expenses:Subscriptions:Spotify USD
+2024-01-01 open Expenses:Subscriptions:Netflix USD
+2024-01-01 open Expenses:Subscriptions:Apple USD
+2024-01-01 open Expenses:Healthcare USD
+2024-01-01 open Expenses:Shopping USD
+2024-01-01 open Expenses:Fee USD
+
+; Equity
+2024-01-01 open Equity:Opening-Balances USD,VTI
+2024-01-01 open Equity:Rounding USD
+
+; Commodities
+2024-01-01 commodity VTI
+  name: "Vanguard Total Stock Market ETF"
+
+; ── Opening balances ──────────────────────────────────────────────────────
+; Anchored before the demo's rolling window so account-balance pages start
+; populated. Numbers picked to look like a real early-career nest egg.
+
+2024-01-01 * "Opening Balance"
+  Assets:Checking:Acme-Bank                  4250.00 USD
+  Assets:Saving:Acme-Bank                   12800.00 USD
+  Assets:Investment:Brokerage:Cash            340.00 USD
+  Equity:Opening-Balances
+
+2024-01-01 * "Opening VTI position"
+  Assets:Investment:Brokerage:VTI              45 VTI {245.00 USD}
+  Equity:Opening-Balances

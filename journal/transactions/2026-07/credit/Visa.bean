@@ -1,0 +1,178 @@
+2026-07-02 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-02 ! "Whole Foods" ""
+  Liabilities:Credit:Visa                        -127.82 USD
+  Expenses:Food:Groceries                         127.82 USD
+
+2026-07-03 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-03 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -6.50 USD
+  Expenses:Food:Coffee                              6.50 USD
+
+2026-07-04 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -8.86 USD
+  Expenses:Food:Coffee                              8.86 USD
+
+2026-07-04 ! "Trader Joes" ""
+  Liabilities:Credit:Visa                         -83.79 USD
+  Expenses:Food:Groceries                          83.79 USD
+
+2026-07-05 ! "Doordash" ""
+  Liabilities:Credit:Visa                         -21.58 USD
+  Expenses:Food:Restaurants                        21.58 USD
+
+2026-07-06 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-06 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-06 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -9.33 USD
+  Expenses:Food:Coffee                              9.33 USD
+
+2026-07-06 ! "Trader Joes" ""
+  Liabilities:Credit:Visa                         -48.25 USD
+  Expenses:Food:Groceries                          48.25 USD
+
+2026-07-07 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-08 ! "Amazon" ""
+  Liabilities:Credit:Visa                         -65.75 USD
+  Expenses:Shopping                                65.75 USD
+
+2026-07-08 ! "Grubhub" ""
+  Liabilities:Credit:Visa                         -17.72 USD
+  Expenses:Food:Restaurants                        17.72 USD
+
+2026-07-08 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-08 ! "Spotify" "Spotify Premium"
+  Expenses:Subscriptions:Spotify                   11.99 USD
+    tid: "spotify:2026-07"
+  Liabilities:Credit:Visa
+
+2026-07-09 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -9.21 USD
+  Expenses:Food:Coffee                              9.21 USD
+
+2026-07-10 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-10 ! "Trader Joes" ""
+  Liabilities:Credit:Visa                         -43.24 USD
+  Expenses:Food:Groceries                          43.24 USD
+
+2026-07-14 ! "Amazon" ""
+  Liabilities:Credit:Visa                         -21.53 USD
+  Expenses:Shopping                                21.53 USD
+
+2026-07-14 ! "Netflix" "Netflix Standard"
+  Expenses:Subscriptions:Netflix                   15.49 USD
+    tid: "netflix:2026-07"
+  Liabilities:Credit:Visa
+
+2026-07-15 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-16 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-16 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -6.70 USD
+  Expenses:Food:Coffee                              6.70 USD
+
+2026-07-16 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -5.07 USD
+  Expenses:Food:Coffee                              5.07 USD
+
+2026-07-18 ! "Whole Foods" ""
+  Liabilities:Credit:Visa                         -69.83 USD
+  Expenses:Food:Groceries                          69.83 USD
+
+2026-07-19 ! "Blue Bottle Coffee" ""
+  Liabilities:Credit:Visa                          -9.41 USD
+  Expenses:Food:Coffee                              9.41 USD
+
+2026-07-19 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -5.92 USD
+  Expenses:Food:Coffee                              5.92 USD
+
+2026-07-20 ! "Trader Joes" ""
+  Liabilities:Credit:Visa                         -46.96 USD
+  Expenses:Food:Groceries                          46.96 USD
+
+2026-07-22 ! "Apple" "Apple One"
+  Expenses:Subscriptions:Apple                     19.95 USD
+    tid: "apple_one:2026-07"
+  Liabilities:Credit:Visa
+
+2026-07-22 ! "Uber" ""
+  Liabilities:Credit:Visa                         -18.07 USD
+  Expenses:Transportation:Rideshare                18.07 USD
+
+2026-07-23 ! "NJ Transit" ""
+  Liabilities:Credit:Visa                         -16.25 USD
+  Expenses:Transportation:Public                   16.25 USD
+
+2026-07-23 ! "Trader Joes" ""
+  Liabilities:Credit:Visa                         -63.79 USD
+  Expenses:Food:Groceries                          63.79 USD
+
+2026-07-24 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-25 ! "Cafe Mogador" ""
+  Liabilities:Credit:Visa                         -47.34 USD
+  Expenses:Food:Restaurants                        47.34 USD
+
+2026-07-25 ! "Grubhub" ""
+  Liabilities:Credit:Visa                         -24.57 USD
+  Expenses:Food:Restaurants                        24.57 USD
+
+2026-07-25 ! "MTA" ""
+  Liabilities:Credit:Visa                          -2.90 USD
+  Expenses:Transportation:Public                    2.90 USD
+
+2026-07-26 ! "Cafe Mogador" ""
+  Liabilities:Credit:Visa                         -50.88 USD
+  Expenses:Food:Restaurants                        50.88 USD
+
+2026-07-26 ! "Lyft" ""
+  Liabilities:Credit:Visa                         -27.41 USD
+  Expenses:Transportation:Rideshare                27.41 USD
+
+2026-07-27 ! "CVS" ""
+  Liabilities:Credit:Visa                         -11.84 USD
+  Expenses:Healthcare                              11.84 USD
+
+2026-07-28 ! "Joe's Pizza" ""
+  Liabilities:Credit:Visa                         -21.42 USD
+  Expenses:Food:Restaurants                        21.42 USD
+
+2026-07-28 ! "Starbucks" ""
+  Liabilities:Credit:Visa                          -8.26 USD
+  Expenses:Food:Coffee                              8.26 USD
+
+2026-07-30 ! "Joe's Pizza" ""
+  Liabilities:Credit:Visa                         -19.08 USD
+  Expenses:Food:Restaurants                        19.08 USD
+
+2026-07-31 ! "Grubhub" ""
+  Liabilities:Credit:Visa                         -21.99 USD
+  Expenses:Food:Restaurants                        21.99 USD

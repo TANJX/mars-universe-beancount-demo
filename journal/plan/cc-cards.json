@@ -1,0 +1,9 @@
+{
+  "Liabilities:Credit:Visa": {
+    "paymentDueDay": 10,
+    "statementBalance": "612.45",
+    "currentBalance": "734.18",
+    "updatedAt": "2026-05-01T08:00:00+00:00",
+    "fundingAccount": "Assets:Checking:Acme-Bank"
+  }
+}

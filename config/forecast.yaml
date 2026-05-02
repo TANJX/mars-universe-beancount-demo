@@ -1,0 +1,144 @@
+# Demo forecast configuration.
+# Loaded by `uv run generate-forecast`. Path: <LEDGER_DIR>/config/forecast.yaml.
+# Drives the recurring transactions (salary, rent, subscriptions, utilities).
+#
+# `months` is intentionally empty — the demo's transactions are produced by
+# the demo generator (scripts/generate-demo-ledger.py in the app repo), which
+# reads the `defaults` section below. If a deployer wants to extend the
+# demo with the standard `generate-forecast` flow, populate `months` and run
+# `uv run generate-forecast`.
+
+forecast:
+  months: []
+  transaction_flag: "*"
+
+# Account aliases used by templates below.
+accounts:
+  Acme-Checking:
+    beancount_account: "Assets:Checking:Acme-Bank"
+    file: "transactions/{year}-{month}/checking/Acme-Bank.bean"
+  Acme-Saving:
+    beancount_account: "Assets:Saving:Acme-Bank"
+    file: "transactions/{year}-{month}/saving/Acme-Bank.bean"
+  Visa:
+    beancount_account: "Liabilities:Credit:Visa"
+    file: "transactions/{year}-{month}/credit/Visa.bean"
+  Rent:
+    beancount_account: "Expenses:Home:Rent"
+    file: "transactions/{year}-{month}/rent.bean"
+
+defaults:
+  salary:
+    payments:
+      - id: paycheck_1
+        date: "weekday:15"
+        payee: "Acme Inc"
+        narration: ""
+        income_account: "Income:Salary:Acme"
+        distribution:
+          Acme-Checking: 2950.00
+      - id: paycheck_2
+        date: "weekday:-1"
+        payee: "Acme Inc"
+        narration: ""
+        income_account: "Income:Salary:Acme"
+        distribution:
+          Acme-Checking: 2950.00
+
+# One-off / recurring non-salary templates the demo uses.
+custom_templates:
+  - id: rent
+    months: []
+    account: Rent
+    date: 1
+    payee: "Cedar Park Residences"
+    narration: "{year}-{month} Rent"
+    postings:
+      - account: "Expenses:Home:Rent"
+        amount: 1850.00
+      - account: "Liabilities:Payable:Rent"
+        amount: null
+
+  - id: rent_clear
+    months: []
+    account: Acme-Checking
+    date: 3
+    payee: "Cedar Park Residences"
+    narration: "{year}-{month} Rent autopay"
+    postings:
+      - account: "Liabilities:Payable:Rent"
+        amount: 1850.00
+      - account: "Assets:Checking:Acme-Bank"
+        amount: null
+
+  - id: spotify
+    months: []
+    account: Visa
+    date: 8
+    payee: "Spotify"
+    narration: "Spotify Premium"
+    postings:
+      - account: "Expenses:Subscriptions:Spotify"
+        amount: 11.99
+      - account: "Liabilities:Credit:Visa"
+        amount: null
+
+  - id: netflix
+    months: []
+    account: Visa
+    date: 14
+    payee: "Netflix"
+    narration: "Netflix Standard"
+    postings:
+      - account: "Expenses:Subscriptions:Netflix"
+        amount: 15.49
+      - account: "Liabilities:Credit:Visa"
+        amount: null
+
+  - id: apple_one
+    months: []
+    account: Visa
+    date: 22
+    payee: "Apple"
+    narration: "Apple One"
+    postings:
+      - account: "Expenses:Subscriptions:Apple"
+        amount: 19.95
+      - account: "Liabilities:Credit:Visa"
+        amount: null
+
+  - id: internet
+    months: []
+    account: Acme-Checking
+    date: 7
+    payee: "Verizon"
+    narration: "Fios Internet"
+    postings:
+      - account: "Expenses:Home:Internet"
+        amount: 79.99
+      - account: "Assets:Checking:Acme-Bank"
+        amount: null
+
+  - id: cc_autopay
+    months: []
+    account: Acme-Checking
+    date: 10
+    payee: "Visa Autopay"
+    narration: "Statement payment"
+    postings:
+      - account: "Liabilities:Credit:Visa"
+        amount: null   # filled at generation time
+      - account: "Assets:Checking:Acme-Bank"
+        amount: null
+
+  - id: savings_transfer
+    months: []
+    account: Acme-Checking
+    date: 16
+    payee: "Acme Bank"
+    narration: "Transfer to savings"
+    postings:
+      - account: "Assets:Saving:Acme-Bank"
+        amount: 600.00
+      - account: "Assets:Checking:Acme-Bank"
+        amount: null
